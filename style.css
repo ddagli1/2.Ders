@@ -1,0 +1,227 @@
+/* ================================================
+   style.css — Bella Tavola Restoran Menüsü
+   Ders 2: CSS Temelleri
+   ================================================ */
+
+
+/* ------------------------------------------------
+   ELEMENT SEÇİCİ — * (evrensel sıfırlama)
+   ------------------------------------------------ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ------------------------------------------------
+   ELEMENT SEÇİCİ — body
+   ------------------------------------------------ */
+body {
+  font-family: 'Lato', sans-serif;      /* Google Fonts */
+  background-color: #FDF6E3;            /* HEX renk */
+  color: #2C1810;                       /* HEX renk */
+}
+
+/* ------------------------------------------------
+   ELEMENT SEÇİCİ — h1, h2, h3
+   ------------------------------------------------ */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;  /* Google Fonts */
+}
+
+
+/* ------------------------------------------------
+   ID SEÇİCİ — #hero
+   Gradient arka plan
+   ------------------------------------------------ */
+#hero {
+  background: linear-gradient(to bottom, #3B1A0E, #6B3728);  /* Gradient */
+  color: #FDF6E3;                                              /* HEX renk */
+  text-align: center;
+  padding: 60px 20px;                                          /* Box model: padding */
+}
+
+/* ------------------------------------------------
+   ID SEÇİCİ — #restoran-adi
+   ------------------------------------------------ */
+#restoran-adi {
+  font-size: 72px;
+  color: #D4A853;    /* HEX renk — altın sarısı */
+  margin-bottom: 8px;  /* Box model: margin */
+}
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .altyazi
+   ------------------------------------------------ */
+.altyazi {
+  font-size: 18px;
+  color: rgb(253, 220, 180);   /* RGB renk */
+}
+
+
+/* ------------------------------------------------
+   ID SEÇİCİ — #ana-icerik
+   ------------------------------------------------ */
+#ana-icerik {
+  max-width: 1000px;
+  margin: 0 auto;       /* Box model: margin — sayfa ortala */
+  padding: 40px 20px;   /* Box model: padding */
+}
+
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .kategori
+   ------------------------------------------------ */
+.kategori {
+  margin-bottom: 56px;  /* Box model: margin */
+}
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .bolum-baslik
+   ------------------------------------------------ */
+.bolum-baslik {
+  font-size: 32px;
+  color: #3B1A0E;                       /* HEX renk */
+  border-bottom: 2px solid #D4A853;     /* Box model: border */
+  padding-bottom: 10px;                 /* Box model: padding */
+  margin-bottom: 24px;                  /* Box model: margin */
+}
+
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .kart-alani
+   Yan yana sıralama (basit flex)
+   ------------------------------------------------ */
+.kart-alani {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .kart
+   Box model'in tüm katmanları burada!
+   ------------------------------------------------ */
+.kart {
+  background-color: #FFFFFF;            /* Renk */
+  border: 1px solid #E8D5B7;           /* Box model: border */
+  border-radius: 10px;                  /* Box model: border-radius */
+  padding: 20px;                        /* Box model: padding */
+  margin-bottom: 8px;                   /* Box model: margin */
+  flex: 1;
+  min-width: 250px;
+}
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .kart.ozel  (çift class)
+   Öne çıkan kartlar için farklı stil
+   ------------------------------------------------ */
+.kart.ozel {
+  border-top: 3px solid #D4A853;        /* Box model: border */
+  background-color: hsl(43, 80%, 97%);  /* HSL renk */
+}
+
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .yemek-adi
+   ------------------------------------------------ */
+.yemek-adi {
+  font-size: 20px;
+  color: #3B1A0E;          /* HEX renk */
+  margin-bottom: 6px;      /* Box model: margin */
+}
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .yemek-aciklama
+   ------------------------------------------------ */
+.yemek-aciklama {
+  font-size: 14px;
+  color: #7A5C4A;          /* HEX renk */
+  margin-bottom: 16px;     /* Box model: margin */
+  line-height: 1.5;
+}
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .kart-alt
+   ------------------------------------------------ */
+.kart-alt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #E8D5B7;   /* Box model: border */
+  padding-top: 12px;               /* Box model: padding */
+}
+
+/* ------------------------------------------------
+   CLASS SEÇİCİ — .fiyat
+   ------------------------------------------------ */
+.fiyat {
+  font-family: 'Playfair Display', serif;  /* Google Fonts */
+  font-size: 24px;
+  color: #6B3728;   /* HEX renk */
+}
+
+
+/* ------------------------------------------------
+   ETİKETLER — farklı renk yöntemleri
+   CLASS SEÇİCİ: .etiket, .vejetaryen, .sef, .acili, .deniz
+   ------------------------------------------------ */
+.etiket {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;          /* Box model: padding */
+  border-radius: 20px;        /* Box model: border-radius */
+}
+
+.vejetaryen {
+  background-color: rgb(39, 174, 96);   /* RGB renk */
+  color: white;
+}
+
+.sef {
+  background-color: hsl(43, 64%, 57%);  /* HSL renk */
+  color: #2C1810;
+}
+
+.acili {
+  background-color: #E74C3C;            /* HEX renk */
+  color: white;
+}
+
+.deniz {
+  background-color: rgba(41, 128, 185, 0.85);  /* RGBA renk */
+  color: white;
+}
+
+
+/* ------------------------------------------------
+   ID SEÇİCİ — #footer
+   Gradient arka plan
+   ------------------------------------------------ */
+#footer {
+  background: linear-gradient(to right, #2C1810, #6B3728);  /* Gradient */
+  color: rgba(253, 246, 227, 0.8);   /* RGBA renk */
+  text-align: center;
+  padding: 32px 20px;                /* Box model: padding */
+  margin-top: 40px;                  /* Box model: margin */
+  font-size: 14px;
+}
+
+
+/* ------------------------------------------------
+   ID SEÇİCİ — #basa-don
+   Sayfa içi anchor (#hero) bağlantısı
+   ------------------------------------------------ */
+#basa-don {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #6B3728;   /* HEX renk */
+  color: #FDF6E3;
+  padding: 10px 16px;          /* Box model: padding */
+  border-radius: 50px;         /* Box model: border-radius */
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
