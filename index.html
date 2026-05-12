@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Tavola – Restoran Menüsü</title>
+  <link rel="stylesheet" href="style.css"> 
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+  <!--
+    Şu an sayfa CSS'SİZ görünüyor.
+    Alttaki satırın yorumunu kaldırınca CSS devreye girer:
+  -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+
+<body>
+
+  <!-- HEADER: id seçici (#hero) ile stillenecek -->
+  <header id="hero">
+    <h1 id="restoran-adi">Bella Tavola</h1>
+    <p class="altyazi">Napoli'nin Lezzetleri</p>
+  </header>
+
+  <!-- ANA İÇERİK -->
+  <main id="ana-icerik">
+
+    <!-- BÖLÜM: Pizzalar — class="kategori" ile stillenecek -->
+    <section class="kategori">
+      <h2 class="bolum-baslik">🍕 Pizzalar</h2>
+
+      <div class="kart-alani">
+
+        <div class="kart">
+          <h3 class="yemek-adi">Margherita</h3>
+          <p class="yemek-aciklama">Domates sosu, mozzarella, fesleğen.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺285</span>
+            <span class="etiket vejetaryen">Vejetaryen</span>
+          </div>
+        </div>
+
+        <div class="kart ozel">
+          <h3 class="yemek-adi">Tartufo Nero</h3>
+          <p class="yemek-aciklama">Siyah trüf, mozzarella, roka, parmesan.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺520</span>
+            <span class="etiket sef">Şef Seçimi</span>
+          </div>
+        </div>
+
+        <div class="kart">
+          <h3 class="yemek-adi">Diavola</h3>
+          <p class="yemek-aciklama">Acı sosis, biber, domates sosu, mozzarella.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺320</span>
+            <span class="etiket acili">Acılı</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BÖLÜM: Makarnalar -->
+    <section class="kategori">
+      <h2 class="bolum-baslik">🍝 Makarnalar</h2>
+
+      <div class="kart-alani">
+
+        <div class="kart ozel">
+          <h3 class="yemek-adi">Cacio e Pepe</h3>
+          <p class="yemek-aciklama">Tonnarelli makarna, pecorino, karabiber.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺275</span>
+            <span class="etiket sef">Şef Seçimi</span>
+          </div>
+        </div>
+
+        <div class="kart">
+          <h3 class="yemek-adi">Linguine all'Astice</h3>
+          <p class="yemek-aciklama">Taze ıstakoz, cherry domates, sarımsak.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺680</span>
+            <span class="etiket deniz">Deniz Ürünü</span>
+          </div>
+        </div>
+
+        <div class="kart">
+          <h3 class="yemek-adi">Pappardelle ai Funghi</h3>
+          <p class="yemek-aciklama">Geniş makarna, yabani mantar, parmesan.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺310</span>
+            <span class="etiket vejetaryen">Vejetaryen</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BÖLÜM: Tatlılar -->
+    <section class="kategori">
+      <h2 class="bolum-baslik">🍮 Tatlılar</h2>
+
+      <div class="kart-alani">
+
+        <div class="kart">
+          <h3 class="yemek-adi">Tiramisù</h3>
+          <p class="yemek-aciklama">Mascarpone, espresso, savoiardi bisküvi.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺145</span>
+          </div>
+        </div>
+
+        <div class="kart">
+          <h3 class="yemek-adi">Panna Cotta</h3>
+          <p class="yemek-aciklama">Limon aromalı panna cotta, taze çilek.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺120</span>
+          </div>
+        </div>
+
+        <div class="kart">
+          <h3 class="yemek-adi">Çikolata Fondanı</h3>
+          <p class="yemek-aciklama">Sıcak fondant, dondurma topu, kakao.</p>
+          <div class="kart-alt">
+            <span class="fiyat">₺165</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER: id seçici (#footer) ile stillenecek -->
+  <footer id="footer">
+    <p>© 2025 Bella Tavola · Bağdat Cad. No:142 · (0216) 345 67 89</p>
+  </footer>
+
+  <!-- Sayfa içi bağlantı — #hero anchor -->
+  <a href="#hero" id="basa-don">↑ Başa Dön</a>
+
+</body>
+</html>
